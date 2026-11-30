@@ -8,5 +8,5 @@ A menu-driven Python console application that helps students register profiles, 
 - Bhavya Chauhan (`S26CSEU2292`)
 - Sonam Rawat (`S26CSEU2308`)
 - Raguvansh Agarwal (`S26CSEU2320`)
-- Shreya (`S26CSEU2395`)
+- Shreya (`S26CSEU2394`)
 - Priyanshu Raj (`S26CSEU2386`)
